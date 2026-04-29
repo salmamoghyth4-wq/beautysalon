@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Spa & Salon de Beauté</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* تحسينات إضافية للصفحة */
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+        }
+
+        header {
+            background: rgba(230, 184, 194, 0.9);
+            text-align: center;
+            padding: 60px 20px;
+            border-radius: 0 0 30px 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            margin-bottom: 15px;
+            color: #8b2b42;
+        }
+
+        header p {
+            font-size: 18px;
+            color: #4b2f3a;
+        }
+
+        nav {
+            background: rgba(217, 154, 165, 0.95);
+            padding: 18px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 500;
+            color: #fff;
+            transition: color 0.3s, transform 0.2s;
+        }
+
+        nav a:hover {
+            color: #fff7f9;
+            transform: scale(1.1);
+        }
+
+        .intro h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #b05a6b;
+        }
+
+        .intro p {
+            font-size: 18px;
+            line-height: 1.9;
+            max-width: 700px;
+            margin: auto;
+            color: #5a3a44;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 35px;
+            margin-top: 30px;
+        }
+
+        .service-card {
+            background: linear-gradient(145deg, #fef6f8, #ffeef1);
+            padding: 35px 25px;
+            border-radius: 25px;
+            box-shadow: 0 18px 45px rgba(0,0,0,0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+        }
+
+        .service-card h3 {
+            color: #b05a6b;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        .service-card p {
+            font-size: 16px;
+            color: #4b2f3a;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 55px rgba(0,0,0,0.22);
+        }
+
+        .slider {
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            padding-bottom: 15px;
+            margin-top: 30px;
+        }
+
+        .slides {
+            display: flex;
+            gap: 25px;
+            padding: 10px 0;
+        }
+
+        .slides img {
+            width: 350px;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 25px;
+            scroll-snap-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            transition: transform 0.4s, box-shadow 0.4s;
+        }
+
+        .slides img:hover {
+            transform: scale(1.08);
+            box-shadow: 0 25px 55px rgba(0,0,0,0.28);
+        }
+
+        footer {
+            background: rgba(230, 184, 194, 0.95);
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+            border-radius: 30px 30px 0 0;
+            color: #4b2f3a;
+            font-weight: 500;
+            box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- فيديو الخلفية -->
+    <video class="bg-video" autoplay muted loop playsinline>
+        <source src="vd.mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+
+    <div class="page">
+
+        <header>
+            <h1>Spa & Salon de Beauté</h1>
+            <p>Bien-être et beauté au féminin</p>
+        </header>
+
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#services">Services</a>
+            <a href="#galerie">Galerie</a>
+            <a href="tarifs.html">Tarifs</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <main class="container">
+
+            <!-- Accueil -->
+            <section id="accueil" class="intro">
+                <h2>Bienvenue</h2>
+                <p>
+                    Bienvenue dans notre Spa & Salon de Beauté,
+                    un espace dédié à la détente, au bien-être
+                    et à la beauté féminine dans une ambiance
+                    douce, raffinée et relaxante.
+                </p>
+            </section>
+
+            <!-- À propos -->
+            <section id="apropos" class="intro light">
+                <h2>À propos de nous</h2>
+                <p>
+                    Notre spa vous accueille pour des soins
+                    esthétiques de qualité et des moments
+                    de relaxation uniques, pensés pour
+                    harmoniser le corps et l’esprit, et
+                    offrir un vrai moment de bien-être.
+                </p>
+            </section>
+
+            <!-- Services -->
+            <section id="services">
+                <h2>Nos services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>💆‍♀️ Soins du visage</h3>
+                        <p>Soin profond pour une peau éclatante et reposée.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>💇‍♀️ Coiffure féminine</h3>
+                        <p>Coupes modernes et coiffures élégantes pour chaque style.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>💅 Manucure & pédicure</h3>
+                        <p>Soin complet des mains et des pieds pour une beauté parfaite.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Galerie -->
+            <section id="galerie">
+                <h2>Galerie</h2>
+                <div class="slider">
+                    <div class="slides">
+                        <img src="images.png" alt="Galerie 1">
+                        <img src="images.png" alt="Galerie 2">
+                        <img src="images.png" alt="Galerie 3">
+                        <img src="images.png" alt="Galerie 4">
+                        <img src="images.png" alt="Galerie 5">
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            © 2026 Spa & Salon de Beauté
+        </footer>
+
+    </div>
+</body>
+</html>
